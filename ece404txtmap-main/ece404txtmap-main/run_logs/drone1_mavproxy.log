@@ -1,0 +1,54 @@
+Connect tcp:127.0.0.1:5760 source_system=255
+Log Directory: /home/mmicha34/project/New folder/ece404txtmap-main/ece404txtmap-main/run_logs/mavproxy_drone1/
+Telemetry log: /home/mmicha34/project/New folder/ece404txtmap-main/ece404txtmap-main/run_logs/mavproxy_drone1/mav.tlog
+Waiting for heartbeat from tcp:127.0.0.1:5760
+AP: Calibrating barometer
+Detected vehicle 1:1 on link 0
+online system 1
+STABILIZE> Mode STABILIZE
+AP: ArduCopter V4.8.0-dev (e36b0017)
+AP: 718053668e9b4f8db899d7acbad5e817
+AP: Frame: QUAD/PLUS
+Received 1370 parameters (ftp)
+Saved 1370 parameters to /home/mmicha34/project/New folder/ece404txtmap-main/ece404txtmap-main/run_logs/mavproxy_drone1/mav.parm
+Saved 1370 defaults to /home/mmicha34/project/New folder/ece404txtmap-main/ece404txtmap-main/run_logs/mavproxy_drone1/defaults.parm
+AP: Barometer 1 calibration complete
+AP: Barometer 2 calibration complete
+Init Gyro**
+AP: ArduPilot Ready
+AP: AHRS: DCM active
+AP: RC7: SaveWaypoint LOW
+AP: EKF3 IMU0 initialised
+AP: EKF3 IMU1 initialised
+AP: AHRS: EKF3 active
+AP: EKF3 IMU0 tilt alignment complete
+AP: EKF3 IMU1 tilt alignment complete
+AP: EKF3 IMU0 MAG0 initial yaw alignment complete
+AP: EKF3 IMU1 MAG0 initial yaw alignment complete
+AP: GPS 1: probing for u-blox at 230400 baud
+AP: GPS 1: detected u-blox
+EOF on TCP socket
+Attempting reconnect
+[Errno 111] Connection refused sleeping
+Unloading module link
+Unloading module signing
+Unloading module log
+Unloading module wp
+Unloading module rally
+Unloading module fence
+Unloading module ftp
+Unloading module param
+Unloading module relay
+Unloading module tuneopt
+Unloading module arm
+Unloading module mode
+Unloading module calibration
+Unloading module rc
+Unloading module auxopt
+Unloading module misc
+Unloading module cmdlong
+Unloading module battery
+Unloading module terrain
+Unloading module output
+Unloading module adsb
+Unloading module layout
